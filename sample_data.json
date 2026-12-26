@@ -1,0 +1,6335 @@
+[
+ {
+  "ad_archive_id": "3976964025794051",
+  "page_name": "HOKA",
+  "is_active": true,
+  "start_date": 1790319600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "HOKA",
+   "body": {
+    "text": "You were so close to your new favorite pair of shoes."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.hoka.com/en/us/membership/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1089030290854269",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1795766400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "New season, new momentum. Find the gear that meets your next goal."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/whats-new/n16o10znrqwzq0cf",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2087216342231765",
+  "page_name": "SHEIN",
+  "is_active": true,
+  "start_date": 1784271600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Don't miss out. Shop SHEIN and find what you really wan"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://m.shein.com/us/ark/default",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1164254659661393",
+  "page_name": "Secret",
+  "is_active": true,
+  "start_date": 1796112000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "my busy NYC girl secret to smelling good all day! #ad @… #newyork #newyorkcity #postgrad"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://click2cart.com/128500nQ",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "921020030571704",
+  "page_name": "Temu Slovenia",
+  "is_active": true,
+  "start_date": 1789542000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.custom_label_0}}Temu: Affordable shopping, tiny app size.💡Save space, save money, and enjoy more! 🎁【Only for new app users with qualifying orders. T&C…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://play.google.com/store/apps/details",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1705766421342341",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1795766400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "New season, new momentum. Find the gear that meets your next goal."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/whats-new/n16o10znrqwzq0cf",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2691456524687631",
+  "page_name": "SHEIN CURVE",
+  "is_active": true,
+  "start_date": 1796889600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Become a fashionista!\nRefresh your wardrobe right now\nCatch the deals before they're gone"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://m.shein.com/us/ark/default",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1787070205708615",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1795766400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Whatever your goals are this season, find the gear that’ll keep you moving."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/whats-new/n16o10znrqwzq0cf",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2635021410284670",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1793084400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Stay pain-free everyday",
+   "body": {
+    "text": "Mom's first fall was in the kitchen.\n\nReaching for a glass.\n\nFoot slipped out from under her.\n\nBruised hip.\n\nWe said bad luck.\n\nSecond fall was the porch steps.…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1645482673596891",
+  "page_name": "OOFOS",
+  "is_active": true,
+  "start_date": 1791961200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "OOfoam™ by OOFOS®",
+   "body": {
+    "text": "Walk a mile in our shoes and you’ll want to walk another one."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.oofos.com/collections/all",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1681096140348291",
+  "page_name": "Temu",
+  "is_active": true,
+  "start_date": 1797321600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "878378358383357",
+  "page_name": "Famous Footwear",
+  "is_active": true,
+  "start_date": 1785740400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Get back into the flow with the latest from Nike! ✨"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.famousfootwear.com/browse/brands/nike",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2664089420722004",
+  "page_name": "Hello Apple",
+  "is_active": true,
+  "start_date": 1797926400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "’Tis the season to Believe.\n\n… and watch Hannah Waddingham: Home for Christmas."
+   },
+   "cta_text": null,
+   "link_url": null,
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1009570251835319",
+  "page_name": "Hello Apple",
+  "is_active": true,
+  "start_date": 1797926400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "’Tis the season to Believe.\n\n… and watch Hannah Waddingham: Home for Christmas."
+   },
+   "cta_text": null,
+   "link_url": null,
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1221117667154586",
+  "page_name": "Hello Apple",
+  "is_active": true,
+  "start_date": 1797926400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "’Tis the season to Believe.\n\n… and watch Hannah Waddingham: Home for Christmas."
+   },
+   "cta_text": null,
+   "link_url": null,
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2006525676682560",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1795161600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "It Just Fits Different",
+   "body": {
+    "text": "With room for your toes, Altra shoes give your feet space to perform. So you can crush your run, not your toes."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/why-altra.html",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "2014615762484200",
+  "page_name": "HIKE Footwear",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "2113133805898508",
+  "page_name": "HIKE Footwear",
+  "is_active": true,
+  "start_date": 1781766000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Best Pain Relief Shoe 2025!",
+   "body": {
+    "text": "After years of knee pain, I thought my running days were over.\n \nHF Cloud barefoot shoes reignited my passion!\n \nMy stride is more natural, my pace has improved…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1841216273836036",
+  "page_name": "Amazon.com",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Shop women's shoes for everyday wear."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.amazon.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "30224331747257278",
+  "page_name": "On",
+  "is_active": true,
+  "start_date": 1797840000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Discover performance-driven shoes, apparel and accessories. Designed to power your every move."
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://www.on.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1150889960764951",
+  "page_name": "Ably One-Click Shopping Uzbekistan",
+  "is_active": true,
+  "start_date": 1795248000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Original va sifatli tanlovni tanlang ♥️\nEslab qoling, narxga yetkazib berish ham kiradi.\n\nGlobbing bilan og'irlik uchun qo'shimcha to'lov to'lamaysiz 😉\n\nAbly Ap…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://ably-app.com/get",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1841129066866373",
+  "page_name": "Earth  Runners",
+  "is_active": true,
+  "start_date": 1780642800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.earthrunners.com/discount/HAPPYTOES10",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1123532487185833",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1795161600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "It Just Fits Different",
+   "body": {
+    "text": "With room for your toes, Altra shoes give your feet space to perform. So you can crush your run, not your toes."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/why-altra.html",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1790813319052245",
+  "page_name": "Capital One Shopping",
+  "is_active": true,
+  "start_date": 1796371200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Add the free Capital One Shopping mobile app and avoid paying full price. This free tool does the work for you."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://capitaloneshopping.com/lp/mobile-extension/sub-clipboard/14Meta",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "3556107694560376",
+  "page_name": "Google Health",
+  "is_active": true,
+  "start_date": 1793257200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Google Health Coach is here",
+   "body": {
+    "text": "Google Health gives adaptive coaching that's personalized for you and your fitness goals.\n\nRequires Google Health Premium subscription (sold separately), Google…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://store.google.com/product/google_health_premium",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1454592559544426",
+  "page_name": "Follow Your Legend",
+  "is_active": true,
+  "start_date": 1778655600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your feet deserve better than basic socks.",
+   "body": {
+    "text": "AlpacaCloud is our custom-engineered blend of alpaca fiber and eucalyptus fiber—crafted to deliver the softest, most breathable socks you’ve ever worn. They’re…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://followyourlegend.com/pages/alpacacloud%C2%AE-socks-for-running",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "4053251314967255",
+  "page_name": "KURU Footwear",
+  "is_active": true,
+  "start_date": 1790665200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "A little day in my life 👟🤍 Mom life = I’m on my feet ALL day, so comfy shoes are a must.\n\nThese DASH Vanta shoes have quickly become an everyday favorite — cute…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.kurufootwear.com/products/unisex-dash-vanta-duskblue-cornflower",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1382900636982203",
+  "page_name": "SHEIN",
+  "is_active": true,
+  "start_date": 1793343600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Experience the perfect blend of comfort and performance in every stride."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://m.shein.com/us/ark/default",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1109153608454247",
+  "page_name": "Roblox",
+  "is_active": true,
+  "start_date": 1787295600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Rule the fashion runway!",
+   "body": {
+    "text": "Showcase your personal style by designing unique outfit ensembles and dominating thematic runway showcases."
+   },
+   "cta_text": "Play game",
+   "link_url": "http://play.google.com/store/apps/details",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "745084101332153",
+  "page_name": "Hobibear.com",
+  "is_active": true,
+  "start_date": 1765872000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Back to nature, comfort starts from the “feet” 👣",
+   "body": {
+    "text": "HOBIBEAR Barefoot Shoes:\n\n💨 Breathable: Dry and comfy all year round.\n🌟 Spacious Toe Box: More freedom, less constraint.\n👣 Flexible: Perfect for running or jump…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://hobibear.com/products/sorrel",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1700243207761064",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1785567600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet. I see folks wearing these every single day. Every single one of them tells me the same thing: the bump keeps…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1128931993280315",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1795766400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "If you only have 30 minutes, go further with weightless gear."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/whats-new/n16o10znrqwzq0cf",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1465136441560676",
+  "page_name": "Peninsula Runners White Rock",
+  "is_active": true,
+  "start_date": 1745737200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Hello Summer!! ☀️",
+   "body": {
+    "text": "🏃🏻‍♀️ We Fit You For Life!\n👉 Whether for running, jogging, walking or life, we have plenty of stock so you can simply get started and keep going. \n🙌 Find the ri…"
+   },
+   "cta_text": "Call now",
+   "link_url": null,
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1667667558327971",
+  "page_name": "Bright Money",
+  "is_active": true,
+  "start_date": 1793343600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "Running low on cash? @… can help ✅ \n#biggerpicturemont #reels #explore"
+   },
+   "cta_text": "Download",
+   "link_url": "https://join.brightmoney.co/265",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1160769806879515",
+  "page_name": "Shoptemu",
+  "is_active": true,
+  "start_date": 1797321600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1732833407969213",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788418800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet—and the case files their advertising never shows you.\n\nI am an orthopedic surgeon. I have spent thousands of h…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1743196296731747",
+  "page_name": "Your Health Journal",
+  "is_active": true,
+  "start_date": 1788764400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Lowest Price We've Ever Done",
+   "body": {
+    "text": "The shoes you think are keeping you safe might be the reason you're unsteady.\n\nThick soles block your brain's connection to the ground. That's how balance quiet…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1847812489244469",
+  "page_name": "Wellis Air",
+  "is_active": true,
+  "start_date": 1777878000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Enter Code MOLD150 for $150 OFF WellisAir units",
+   "body": {
+    "text": "1 in 4 homes likely have mold and often you can’t see it.\nMine was one of them.\nAnd it showed up on my bloodwork.\n@… is a pivotal part in keeping my…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://wellisairpure.com/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1182434187477259",
+  "page_name": "Hello Apple",
+  "is_active": true,
+  "start_date": 1797926400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "’Tis the season to Believe.\n\n… and watch Hannah Waddingham: Home for Christmas."
+   },
+   "cta_text": null,
+   "link_url": null,
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "27684021694592124",
+  "page_name": "Famous Footwear",
+  "is_active": true,
+  "start_date": 1785740400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "New & trending Under Armour for you! ⚡"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.famousfootwear.com/browse/brands/under-armour",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1125913986736934",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1793084400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "3 Early Signs of \"Nursing Home\" Knee Degeneration",
+   "body": {
+    "text": "Most people who end up in assisted living after a devastating fall never realize their body gave them three quiet warnings before it was too late.\n\nHere's what…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li05",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2096344301026070",
+  "page_name": "SHEIN",
+  "is_active": true,
+  "start_date": 1796716800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Don't miss out. Shop SHEIN and find what you really wan"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://m.shein.com/us/ark/default",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1987313615243688",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "The Right Fit at Fleet Feet",
+   "body": {
+    "text": "You’ve got the goal. We’ve got the guidance. Get fit id® and expert outfitting to find the right shoes for your next adventure."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/altra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "33797548719888578",
+  "page_name": "PowerStep",
+  "is_active": true,
+  "start_date": 1771228800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Comfort That’s Clinically Proven and Cost-Effective",
+   "body": {
+    "text": "Back, knee, or hip pain often starts with poor foot alignment. PowerStep orthotics provide clinically proven support that helps correct your foundation—reducing…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.powerstep.com/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1980054106002551",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1792998000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Free 30 Day Trial Run",
+   "body": {
+    "text": "The Altra Fit gives your feet room to actually move. Zero drop keeps every step stable and cushioned. Try them for yourself."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/products/womens-torin-9-al0a85uh",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1459679113014559",
+  "page_name": "JD Sports US",
+  "is_active": true,
+  "start_date": 1792998000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Different by design. Shop styles you won't find anywhere else, plus free shipping on orders $75+"
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://www.jdsports.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1147904127644048",
+  "page_name": "Temu",
+  "is_active": true,
+  "start_date": 1794470400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "{{product.custom_label_0}}🎉Prices slashed on items you've viewed! Don't miss it! Open the Temu app and shop now! 💕"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/rs/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "28834526379546436",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1792998000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Free Shipping + Returns",
+   "body": {
+    "text": "Use your HSA/FSA funds to buy Altra shoes & feel the comfort, balance, & strength. Find out if you qualify today!"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/products/womens-torin-9-al0a85uh",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "2123264748835903",
+  "page_name": "Your Health Journal",
+  "is_active": true,
+  "start_date": 1788764400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Lowest Price We've Ever Done",
+   "body": {
+    "text": "The shoes you think are keeping you safe might be the reason you're unsteady.\n\nThick soles block your brain's connection to the ground. That's how balance quiet…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2461106581383202",
+  "page_name": "SKECHERS",
+  "is_active": true,
+  "start_date": 1793952000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Shop Skechers Now",
+   "body": {
+    "text": "Skechers Hands Free Slip-ins®: Aero Burst™ — High-performance running shoes made to help you put in the work."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.skechers.com/aero-running/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1452639736942231",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "lululemon",
+   "body": {
+    "text": "500+ styles are in play. Close out the year strong, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1046831354381238",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1784703600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet. I see folks wearing these every single day. Every single one of them tells me the same thing: the bump keeps…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1086507116512502",
+  "page_name": "FoxAlien",
+  "is_active": true,
+  "start_date": 1732003200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://www.foxalien.com/products/cnc-router-masuter-3s",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1704528817415166",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Start With fit id®",
+   "body": {
+    "text": "Fleet Feet fit id found me my perfect fit with Cloudmonster 3."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/on",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1632041108487372",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1787727600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Stop guessing. Find your perfect pair of shoes today.",
+   "body": {
+    "text": "At Fleet Feet, we match you with your soul mate."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/altra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "4040924706203828",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1794988800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Stay pain-free everyday",
+   "body": {
+    "text": "I was sixteen when I made the promise to grandpa. No nursing homes.\n\nWe were standing outside the church. Grandma's funeral. Everyone else had gone inside. Just…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2171986187535750",
+  "page_name": "Shoptemu",
+  "is_active": true,
+  "start_date": 1793084400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "{{product.custom_label_0}}👀 𝗗𝗶𝘀𝗰𝗼𝘃𝗲𝗿 𝗚𝗿𝗲𝗮𝘁 𝗗𝗲𝗮𝗹𝘀 🚀 🔥𝗕𝘂𝘆 𝗯𝗶𝗴, 𝘀𝗮𝘃𝗲 𝗯𝗶𝗴 🎁"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1980661979280968",
+  "page_name": "KANE Footwear",
+  "is_active": true,
+  "start_date": 1791874800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your After-the-Miles Essential",
+   "body": {
+    "text": "Marathon season is here, and so is your next recovery essential. Discover two fresh styles inspired by the miles, made for everything that happens after them."
+   },
+   "cta_text": "See details",
+   "link_url": "https://kanefootwear.com/products/revive-ob-marathon-26",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1074962241988015",
+  "page_name": "Hike Footwear",
+  "is_active": true,
+  "start_date": 1790319600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Barefoot shoes for better health 🥰",
+   "body": {
+    "text": "“I’ve never stepped into a shoe this easily—no bending, no fumbling. HF Stride’s Hands-Off Entry is a game-changer!” – Maria, 58\n \nExperience the all-new HF Str…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://pay.hike-footwear.com/p2-s1-adv-bal-v1",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1783071379322899",
+  "page_name": "Mellow Night Essentials",
+  "is_active": true,
+  "start_date": 1779951600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your Feet Deserve Better Than This",
+   "body": {
+    "text": "\"The day’s end brings a familiar, unwelcome guest: a deep, throbbing ache that radiates from your heels to the balls of your feet. For those who spend their hou…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://mellowsleep.com/pages/shop",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1869472107727647",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1797235200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Discover the Altra Difference",
+   "body": {
+    "text": "Why aren’t all shoes shaped like feet? Room for your toes = comfortable runs!\nDiscover Altra today."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/pages/why-altra",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1653991132852758",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1793170800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Healthier Feet Start Here 👟",
+   "body": {
+    "text": "Your feet weren't designed for stiff, narrow shoes. 🦶\n\nBarefoot shoes help your feet move the way nature intended:\n\n✅ Wide toe box gives your toes room to sprea…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li05",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1015996238140133",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788073200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet—and the case files their advertising never shows you.\n\nI am an orthopedic surgeon. I have spent thousands of h…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1053359421112756",
+  "page_name": "Strava",
+  "is_active": true,
+  "start_date": 1794902400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "volume up for some Wizdom 🔊\n\nJoin the challenge, Wiz Khalifa: Church on the Move at the 🔗 in bio"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://www.strava.com/register-now",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1547229806281158",
+  "page_name": "Jenni Bag",
+  "is_active": true,
+  "start_date": 1762675200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Do I regret buying this travel bag?",
+   "body": {
+    "text": "We are sorry. But we have to leak this — the $89 bag that's quietly replacing carry-ons and checked luggage.\n\nYou know that one friend who always packs smart an…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://jennibag.com/products/jennitravelbag-2",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "980138938157554",
+  "page_name": "HIKE Footwear",
+  "is_active": true,
+  "start_date": 1781766000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "What's Really Behind Most Senior Falls",
+   "body": {
+    "text": "Balance doesn't fail because you got older.\n\nIt fails because your shoes stopped letting your feet do their job.\n\nThick soles block the signals your brain needs…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "832916173199731",
+  "page_name": "Super Shoes",
+  "is_active": true,
+  "start_date": 1777878000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Super Shoes",
+   "body": {
+    "text": "A comfortable hiker that actually feels good all day.\n\nWe've got them in-store at Super Shoes — come try them on."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.supershoes.com/en/shop-merrell/",
+   "display_format": "CAROUSEL"
+  }
+ },
+ {
+  "ad_archive_id": "1734776797616335",
+  "page_name": "K-Swiss",
+  "is_active": true,
+  "start_date": 1792738800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Mellow Comfort. 30% Off.",
+   "body": {
+    "text": "All-day comfort at a price you'll love. The K-Swiss Mellow delivers lightweight, responsive cushioning to ease foot fatigue — breathable mesh keeps feet cool, w…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://kswiss.com/products/04965-008-m",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1573864613675461",
+  "page_name": "Konjoun Barefoot",
+  "is_active": true,
+  "start_date": 1776322800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "🦶 Every step in cushioned shoes makes this worse",
+   "body": {
+    "text": "This almost never happens.\n\nSuperSocks Wood Carved Edition is running a limited BOGO offer right now — and if you've been sitting on this, this is the window.…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://konjoun.com/products/supersocks-wood-carved-edition",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2282934529162188",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1794556800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Stay pain-free everyday",
+   "body": {
+    "text": "I am 81. I was a florist at the White House for 42 years. And I can finally tell you what the permanent staff were hiding from every president, every first lady…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li05",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2905418716506211",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "lululemon",
+   "body": {
+    "text": "500+ styles are in play. Close out the year strong, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1527278068889814",
+  "page_name": "Your Health Journal",
+  "is_active": true,
+  "start_date": 1781852400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Best Walking Shoe 2026!",
+   "body": {
+    "text": "Experience the sensation of walking on clouds with HF Cloud…\n \n💭 Designed based on feedback from 1,450,000+ happy customers, these shoes are your key to ultimat…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "4007503559384568",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1794988800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Stay pain-free everyday",
+   "body": {
+    "text": "Mom's first fall was in the kitchen.\n\nReaching for a glass.\n\nFoot slipped out from under her.\n\nBruised hip.\n\nWe said bad luck.\n\nSecond fall was the porch steps.…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1725249742513909",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "lululemon",
+   "body": {
+    "text": "500+ styles are in play. Close out the year strong, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1589130492699514",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788764400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet.\n\nI am Dr. Patel. I have spent thirty years in orthopedic surgery, and I have cut the damage caused by bad foo…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1881831043157560",
+  "page_name": "SHEIN",
+  "is_active": true,
+  "start_date": 1796544000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Today's hot deals\nExplore chic picks now\nGet more surprises from SHEIN"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://m.shein.com/us/ark/default",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "28128102610144830",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1787727600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Shop now at Fleet Feet",
+   "body": {
+    "text": "From your daily route to a full day on the go, the New Balance Fresh Foam X 860 v15 delivers cushioned comfort, a secure feel and reliable support with every st…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/new-balance",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1063608129297123",
+  "page_name": "Nurse Finds",
+  "is_active": true,
+  "start_date": 1771228800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Orthopedic Shoes | 40% OFF",
+   "body": {
+    "text": "\"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.\n\nI switched to ComfortWear 2 years ago,…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://comfortorthowear.com/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2187016758824765",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1785049200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE + $10 Gift Card",
+   "body": {
+    "text": "Here are six shoes that are destroying your feet. I see my students wearing these every single day. Let me break down exactly what each one is doing to you.\n\nNu…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1420917176232720",
+  "page_name": "AliExpress",
+  "is_active": true,
+  "start_date": 1792479600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "🎉 Huge Sale! 🎉\nUp to 80% off everything!\nDon't miss out—buy your favorites now! 🛒\nOnly for a limited time!"
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://s.click.aliexpress.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1368702715281628",
+  "page_name": "My-HappyFeet Socks",
+  "is_active": true,
+  "start_date": 1776495600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Only My-HappyFeet Brings You This Kind of Foot Pain Relief",
+   "body": {
+    "text": "Most people just learn to live with sore feet.  It's rarely a sharp pain, just a dull soreness that nags in the background.\n\nHappy Feet can help! We've designed…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "http://my-happyfeet.com/fbc",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1302979071371791",
+  "page_name": "Follow Your Legend",
+  "is_active": true,
+  "start_date": 1778655600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your feet deserve better than basic socks.",
+   "body": {
+    "text": "AlpacaCloud is our custom-engineered blend of alpaca fiber and eucalyptus fiber—crafted to deliver the softest, most breathable socks you’ve ever worn. They’re…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://followyourlegend.com/pages/alpacacloud%C2%AE-socks-for-running",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1083367241423071",
+  "page_name": "HIKE Footwear",
+  "is_active": true,
+  "start_date": 1795075200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Barefoot shoes for better health 🥰",
+   "body": {
+    "text": "Biggest sale of the year. Last 200 pairs. Ends midnight.\n\nPrevents falls and slips. Relieves knee pain and swelling. Restores natural balance.\n\nIf any of those…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://offers.hike-footwear.com/l/li05",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1623965579414982",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1794384000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "Years of running, lifting, and training for endurance races… and somehow I never really thought about my feet. \n\nLately I’ve been paying a lot more attention to…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/pages/why-altra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1810765123305675",
+  "page_name": "361 Sport",
+  "is_active": true,
+  "start_date": 1793084400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "🎃 TRICK OR TREAT. SAVE UP TO $60!\nShop 361 sport Halloween deals on signature basketball shoes, running shoes, and more. Your next performance pair is waiting a…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://361sport.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1786707139276249",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1791788400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Free 30 Day Trial Run",
+   "body": {
+    "text": "The Altra Fit gives your feet room to actually move. Zero drop keeps every step stable and cushioned. Try them for yourself."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-ca/products/womens-torin-9-al0a85uh",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2197685871082387",
+  "page_name": "Big 5 Sporting Goods",
+  "is_active": true,
+  "start_date": 1783666800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": null
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://www.big5sportinggoods.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1503302701144003",
+  "page_name": "My-HappyFeet Socks",
+  "is_active": true,
+  "start_date": 1777878000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Only My-HappyFeet Brings You This Kind of Foot Pain Relief",
+   "body": {
+    "text": "Most people just learn to live with sore feet.  It's rarely a sharp pain, just a dull soreness that nags in the background.\n\nHappy Feet can help! We've designed…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "http://my-happyfeet.com/fbc",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1152191300557878",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1796630400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Get Your Independence Back",
+   "body": {
+    "text": "I am 79. Three years ago, my grandson drove me to a nursing home himself. The same boy who promised me, when he was twelve, that he would never let that happen.…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1013719434347974",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1776409200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "The Right Fit at Fleet Feet",
+   "body": {
+    "text": "You’ve got the goal. We’ve got the guidance. Get fit id® and expert outfitting to find the right shoes for your next adventure."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/altra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1010202951637141",
+  "page_name": "Under Armour",
+  "is_active": true,
+  "start_date": 1796716800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "UA Charged+ Rogue 6 Women's Running Shoes | Under Armour",
+   "body": {
+    "text": null
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.underarmour.com/en-us/p/ua_charged%2B_rogue_6_womens_running_shoes/6006720.html",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2200403663897484",
+  "page_name": "Amer Sports",
+  "is_active": true,
+  "start_date": 1796198400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Amer Sports",
+   "body": {
+    "text": "At Amer Sports, our products move us, and our shared passion for sport and the outdoors helps connect us across teams and around the world.\n\nWhat kind of produc…"
+   },
+   "cta_text": "Visit Instagram profile",
+   "link_url": "https://instagram.com/amersportsgroup",
+   "display_format": "CAROUSEL"
+  }
+ },
+ {
+  "ad_archive_id": "470446769446798",
+  "page_name": "Glomance",
+  "is_active": true,
+  "start_date": 1746514800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://romancetheglow.com/",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1230925192452521",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1785049200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet. I see folks wearing these every single day. Every single one of them tells me the same thing: the bump keeps…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1020341070539088",
+  "page_name": "WearStand",
+  "is_active": true,
+  "start_date": 1783407600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "Doctors… or not why aren’t you wearing SHOES that are designed for STANDING 👀\n\n• The 1st and only HSA/FSA eligible recovery shoe built to dissipate impact and k…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.standshoes.com/products/antigrav1",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1218781817265685",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "lululemon",
+   "body": {
+    "text": "500+ styles are in play. Close out the year strong, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1101539472828364",
+  "page_name": "Reebok",
+  "is_active": true,
+  "start_date": 1788332400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": null
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.reebok.com/pages/running-shoes",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2046214079329277",
+  "page_name": "Many Hopes",
+  "is_active": true,
+  "start_date": 1779865200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "See details",
+   "link_url": "https://manyhopes.org/rise/",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1870131027694879",
+  "page_name": "Google Chrome",
+  "is_active": true,
+  "start_date": 1790665200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Get Google Chrome",
+   "body": {
+    "text": "Get the browser with Gemini built in. Download Google Chrome today."
+   },
+   "cta_text": "Download",
+   "link_url": "https://www.google.com/chrome/download-chrome/",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2007563130140262",
+  "page_name": "Relay Goods",
+  "is_active": true,
+  "start_date": 1773817200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER"
+  ],
+  "collation_count": 6,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Unworn Elite Gear for Less",
+   "body": {
+    "text": "Budget-friendly performance footwear from top brands. Shop certified running shoes that others returned — but you'll love."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://relaygoods.com/",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1830200118024496",
+  "page_name": "WSS",
+  "is_active": true,
+  "start_date": 1792393200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Double up and save",
+   "body": {
+    "text": "Why settle for one? Mix & match two pairs and save more at WSS."
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://shopwss.com/",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1811270606878151",
+  "page_name": "Fit2Run, The Runner's Superstore",
+  "is_active": true,
+  "start_date": 1792393200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Gear that keeps up with every mile. 🏃‍♀️ Shop top running shoes at Fit2Run."
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://www.fit2run.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1912472353259624",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "lululemon",
+   "body": {
+    "text": "500+ styles are in play. Close out the year strong, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1500938204859952",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1778569200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/altra",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1344327917417747",
+  "page_name": "Go Running Club",
+  "is_active": true,
+  "start_date": 1786086000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "GO FLUX",
+   "body": {
+    "text": "Feel the difference in American-engineered shoes that blend performance, comfort and effortless style."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://gorunning.club/products/vrt-r260",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1838092697235973",
+  "page_name": "KURU Footwear",
+  "is_active": true,
+  "start_date": 1795766400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Time Is Running Out",
+   "body": {
+    "text": "The clock's ticking on your FSA funds! Put them toward KURU shoes and save an average of 30%. Use yours by Dec. 31.\n\n*HSA/FSA tax savings vary. Learn more at tr…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.kurufootwear.com/pages/p-hsa-fsa",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1088353260798833",
+  "page_name": "Flux Footwear",
+  "is_active": true,
+  "start_date": 1788418800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 9,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "HSA/FSA Approved with TrueMed",
+   "body": {
+    "text": "PSA for anyone with an HSA or FSA card: you can use it on Flux. Your comfort just became a qualified expense."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://fluxfootwear.com/pages/truemed",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1745995303256223",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1784962800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Look at this. Your Crocs are melting off your feet in the sun and you do not even know it. The plastic is pooling on the ground. And look at your foot inside. T…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "940999275098691",
+  "page_name": "Burju Shoes",
+  "is_active": true,
+  "start_date": 1788764400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Elevate Your Dance Game with {{product.name}}",
+   "body": {
+    "text": "Dance heels you can wear beyond the dance floor!\nYes! You can wear your Burju shoes for a dance class, while running errands, or at the office.\n✅ Made for indoo…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://burjushoes.com/collections/best-sellers",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "4422226191333596",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1785049200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Look at this. Your shoe is melting in front of your eyes and you can see exactly what it has been doing to your toe. That is not genetics. That is what happens…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1336761548594854",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1780642800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/on",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1116411871336467",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1791356400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here is the main reason your feet are hurting 👇"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "4068404446801336",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1789196400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet.\n\nI am Dr. Patel. I have spent thirty years in orthopedic surgery, and I have cut the damage caused by bad foo…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1692582199241531",
+  "page_name": "Orthofeet",
+  "is_active": true,
+  "start_date": 1794470400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Walk With Comfort or Your Money Back!",
+   "body": {
+    "text": "See for yourself why over 250,000 people love Orthofeet!"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.orthofeet.com/pages/wide-shoes",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1729035358742996",
+  "page_name": "Temu Spotlights",
+  "is_active": true,
+  "start_date": 1797321600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "💝 𝗗𝗶𝘀𝗰𝗼𝘃𝗲𝗿 𝘂𝗻𝗯𝗲𝗮𝘁𝗮𝗯𝗹𝗲 𝗱𝗲𝗮𝗹𝘀 𝗼𝗻 𝗧𝗲𝗺𝘂! 𝗙𝗶𝗻𝗱 𝘄𝗵𝗮𝘁 𝘆𝗼𝘂 𝗻𝗲𝗲𝗱 𝗮𝘁 𝗽𝗿𝗶𝗰𝗲𝘀 𝘆𝗼𝘂'𝗹𝗹 𝗹𝗼𝘃𝗲. 𝗦𝗵𝗼𝗽 𝘀𝗺𝗮𝗿𝘁, 𝘀𝗮𝘃𝗲 𝗯𝗶𝗴! 𝗖𝗹𝗶𝗰𝗸 𝗻𝗼𝘄! 🎉 #𝘁𝗲𝗺𝘂 ##𝘁𝗿𝗲𝗻𝗱𝗶𝗻𝗴"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1078668304568083",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788418800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet—and the damage may not stop at your toes.\n\nMy grandmother was a root doctor in the Mississippi Delta. People c…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2293301731255276",
+  "page_name": "Smooche",
+  "is_active": true,
+  "start_date": 1796371200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Once a Year: 60% Off + Free Gifts",
+   "body": {
+    "text": "We do this once a year, and this is it. 60% off our Reverse-Time Peptide Serum, plus free gifts in every order. It's the biggest sale we've ever run. Here's why…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://smooche.com/products/reverse-time-peptide-serum-quiz",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1067477926241363",
+  "page_name": "Cosy Island",
+  "is_active": true,
+  "start_date": 1786431600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "🤎The Fall style you’ll wear on repeat✨\nLove these @… Penny Pumps, so comfy and such a great look! They come in several neutral colors\n✨Find th…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://cosyisland.co/collections/4171-collection",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2354219031779748",
+  "page_name": "CURREX",
+  "is_active": true,
+  "start_date": 1784185200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Support for Every Run",
+   "body": {
+    "text": "When you're logging serious miles, every detail matters. That's why Ken Rideout trusts CURREX RUNPRO in both his training shoes and race day shoes. Watch why be…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://currex.com/products/runpro",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1836230477736381",
+  "page_name": "Salomon",
+  "is_active": true,
+  "start_date": 1790838000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name | titleize}}",
+   "body": {
+    "text": "Built to tackle the toughest trails, discover trail running shoes that bring exceptional comfort, grip and performance."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.salomon.com/en-us/c/sports/trail-running/shoes",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1565302894892652",
+  "page_name": "Commbi",
+  "is_active": true,
+  "start_date": 1764403200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Mix & Match Comfort",
+   "body": {
+    "text": "With a premium suede upper and breathable microsuede lining, the Desert Burro wraps your foot in effortless comfort—thanks to a memory foam mid-layer and leathe…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://commbi.co/products/the-cowboy-burro",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2264974310906455",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "The Right Fit at Fleet Feet",
+   "body": {
+    "text": "You’ve got the goal. We’ve got the guidance. Get fit id® and expert outfitting to find the right shoes for your next adventure."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/altra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "28986993060888422",
+  "page_name": "Born Primitive",
+  "is_active": true,
+  "start_date": 1786604400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://bornprimitive.com/products/mens-savage-1-cv-dont-tread-on-me-camo",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "4531507507163964",
+  "page_name": "Wuffes",
+  "is_active": true,
+  "start_date": 1789801200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "The support your pup deserves 🐶",
+   "body": {
+    "text": "This is why I've started giving my dog Wuffes 🐕"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://wuffes.com/pages/jc-5-reasons-2026-v3",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1107515878369903",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788418800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet.\n\nI have led armies across ten thousand miles. No soldier survives a march when his foundation fails—and I wou…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1720716999612904",
+  "page_name": "Amazon.com",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Shop our selection of men's shoes at Amazon."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.amazon.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1453097342920216",
+  "page_name": "Detox Support Community",
+  "is_active": true,
+  "start_date": 1794988800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Feel Like Yourself Again",
+   "body": {
+    "text": "I found my brother's kidney results in a coffee can full of receipts, sitting right next to a fishing license he never got to use.\n\nThe license still had the fo…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://auniva.co/products/pomegranate",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2226669271526290",
+  "page_name": "Stepprs",
+  "is_active": true,
+  "start_date": 1792652400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your Feet Deserve Better!",
+   "body": {
+    "text": "Say Goodbye to Foot Pain & Hello to ALL-DAY Comfort 🧡\n\n✅ \"Reduces strain on the foot\" — Dr. Thomas\n✅ Support Your Overall Foot Health\n✅ 100,000+ Happy Customers…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://stepprs.com/pages/review-3",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2061388514465517",
+  "page_name": "Flux Footwear",
+  "is_active": true,
+  "start_date": 1786431600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 6,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fluxfootwear.com/pages/graphene-xt-vs-nobull",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1051165877817006",
+  "page_name": "Flux Footwear",
+  "is_active": true,
+  "start_date": 1787900400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 9,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "HSA/FSA Approved with TrueMed",
+   "body": {
+    "text": "PSA for anyone with an HSA or FSA card: you can use it on Flux. Your comfort just became a qualified expense."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://fluxfootwear.com/pages/truemed",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "2253312238728413",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Up to 50% off select styles, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1511433240872827",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1796025600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Keep your practice going with stylish gear that performs. As always, just leave the shipping and returns to us."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/whats-new/n16o10znrqwzq0cf",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2333961133907089",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Up to 50% off select styles, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1365759255052278",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1785913200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet. I have operated on thousands of bunions. I have cut this damage out of feet for over a decade. And every sing…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "4066130180188479",
+  "page_name": "Wellis Air",
+  "is_active": true,
+  "start_date": 1777878000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Enter Code MOLD150 for $150 OFF WellisAir units",
+   "body": {
+    "text": "1 in 4 homes likely have mold and often you can’t see it.\nMine was one of them.\nAnd it showed up on my bloodwork.\n@… is a pivotal part in keeping my…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://wellisairpure.com/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2181007229170141",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1797580800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Feel safe on your feet again",
+   "body": {
+    "text": "I am 76. My husband has been gone three years. Last month, my neighbor called my son to tell him she had seen me down by the lake at sunrise, arm in arm with a…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1615572943915930",
+  "page_name": "WearStand",
+  "is_active": true,
+  "start_date": 1792652400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "High Performance Recovery Shoes",
+   "body": {
+    "text": "Whether you're traveling, working on your feet, or just relaxing at home – AntiGrav shoes from STAND+ are engineered for recovery, built for long days, and trus…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.standshoes.com/products/antigrav1-snow",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1035473382163695",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Discover Altra at Fleet Feet",
+   "body": {
+    "text": "Treat yourself to the fit id® Outfitting Experience and feel the difference."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/altra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1241894231397193",
+  "page_name": "CURREX",
+  "is_active": true,
+  "start_date": 1772611200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "Our feet are literally carrying us through thousands of steps every run, and I’ve been way more intentional about foot comfort these past few months, which has…"
+   },
+   "cta_text": "Order now",
+   "link_url": "https://currex.com/pages/runpro-insoles-for-running",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2068188930725529",
+  "page_name": "Runner's World",
+  "is_active": true,
+  "start_date": 1790838000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "These deals include daily trainers, stability shoes, and marathon racers."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.amazon.com/shop/runnersworld/list/K35D8T3F24RS",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "888008270923577",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1777273200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/asics",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1037631245635780",
+  "page_name": "Zumba Fitness",
+  "is_active": true,
+  "start_date": 1785913200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.zumbawear.com/collections/shoes",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1396879042316440",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1784962800,
+  "end_date": 1798185600,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Look. This is a healthy foot. This is the equipment you were issued the day you were born. Wide. Toes spread. Big toe straight. And this is what thirty years of…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1692056572535621",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1795161600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Get Your Independence Back",
+   "body": {
+    "text": "I am 81. I was a florist at the White House for 42 years. And I can finally tell you what the permanent staff were hiding from every president, every first lady…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2015229009178347",
+  "page_name": "American Health Support Group",
+  "is_active": true,
+  "start_date": 1791961200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "The Hidden Reason Your Back Pain Runs Down Your Leg",
+   "body": {
+    "text": "The last normal thing my husband did was walk to the end of the driveway to get the mail. Then one Tuesday he asked me to do it. He never got it again.\n\nMy name…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://trvl.trynervalley.com/7ee0154e-82e5-4acd-9159-3305c02f0ef9",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2397079147734398",
+  "page_name": "SHEIN",
+  "is_active": true,
+  "start_date": 1796716800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Don't miss out. Shop SHEIN and find what you really wan"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://m.shein.com/us/ark/default",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1821270869202285",
+  "page_name": "Smooche",
+  "is_active": true,
+  "start_date": 1796112000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Once a Year: 60% Off + Free Gifts",
+   "body": {
+    "text": "We do this once a year, and this is it. 60% off our Reverse-Time Peptide Serum, plus free gifts in every order. It's the biggest sale we've ever run. Here's why…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://smooche.com/products/reverse-time-peptide-serum-quiz",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1540676260621634",
+  "page_name": "Super Shoes",
+  "is_active": true,
+  "start_date": 1787727600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Super Shoes",
+   "body": {
+    "text": "We've got a lot of men’s athletic styles in right now.\n\nStop by Super Shoes and find your next pair."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.supershoes.com/en/shop-mens-sneakers-and-athletic-shoes/",
+   "display_format": "CAROUSEL"
+  }
+ },
+ {
+  "ad_archive_id": "1328682518652120",
+  "page_name": "Fleet Feet Tucson",
+  "is_active": true,
+  "start_date": 1757574000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Fleet Feet Tucson",
+   "body": {
+    "text": "👟✨ Step into comfort, Tucson! ✨👟\nAt Fleet Feet Tucson, we do more than just sell shoes—we fit them to YOU.\n\nCome in for a custom shoe fitting and personalized r…"
+   },
+   "cta_text": "Apply now",
+   "link_url": "https://www.fleetfeet.com/s/tucson",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1173263072298876",
+  "page_name": "Brooks Running",
+  "is_active": true,
+  "start_date": 1796371200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "three marathons later… one thing hasn’t changed: my love for the @… Glycerin Max!!\n\nso excited to enter my next chapter of running with the Glycerin…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://www.brooksrunning.com/en_us/featured/glycerin/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2269019600310230",
+  "page_name": "Fall Prevention Tips",
+  "is_active": true,
+  "start_date": 1794556800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "3 Early Signs of \"Nursing Home\" Knee Degeneration",
+   "body": {
+    "text": "Most people who end up in assisted living after a devastating fall never realize their body gave them three quiet warnings before it was too late.\n\nHere's what…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li05",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1426692459666532",
+  "page_name": "361 Sport",
+  "is_active": true,
+  "start_date": 1792306800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "🔥 Performance Shoes From $99\nShop selected 361 sport basketball, running, and court-ready styles at better prices"
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://361sport.com/",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2389394171599641",
+  "page_name": "Shoptemu",
+  "is_active": true,
+  "start_date": 1792566000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "{{product.custom_label_0}}👀 𝗗𝗶𝘀𝗰𝗼𝘃𝗲𝗿 𝗚𝗿𝗲𝗮𝘁 𝗗𝗲𝗮𝗹𝘀 🚀 🔥𝗕𝘂𝘆 𝗯𝗶𝗴, 𝘀𝗮𝘃𝗲 𝗯𝗶𝗴 🎁"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2597077864036234",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "lululemon",
+   "body": {
+    "text": "500+ styles are in play. Free shipping, no minimums."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "909548385472667",
+  "page_name": "My-HappyFeet Socks",
+  "is_active": true,
+  "start_date": 1777878000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Only My-HappyFeet Brings You This Kind of Foot Pain Relief",
+   "body": {
+    "text": "Most people just learn to live with sore feet.  It's rarely a sharp pain, just a dull soreness that nags in the background.\n\nHappy Feet can help! We've designed…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "http://my-happyfeet.com/fbc",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2266348647550008",
+  "page_name": "Born Primitive",
+  "is_active": true,
+  "start_date": 1790665200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://bornprimitive.com/collections/land-of-the-free-collection",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "2335957300282909",
+  "page_name": "Oobend",
+  "is_active": true,
+  "start_date": 1793516400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Now on Sale: 50% Off",
+   "body": {
+    "text": "In the 1970s, America switched to foam shoes. Kyoto never did. 👣\n\nTheir shoemakers kept the old way: thin real rubber, a wide front, and a knit top that stretch…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://oobend.com/pages/oobend-slip-on-lp5",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2237863623665436",
+  "page_name": "Travel Finds",
+  "is_active": true,
+  "start_date": 1784617200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "2026's Best Shoes For Travel",
+   "body": {
+    "text": "Shoes made for long flights, traveling, and walking 50,000+ steps.\n\n✈️ All-Day Comfort: Travel comfortably without sore feet.\n🦶 Superior Arch Support: Keeps you…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://comfortorthowear.com/pages/10-reasons-why-these-shoes-are-your-perfect-travel-companion-this-summer",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1739289027765781",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1796198400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "10+ ankle sprains later, I finally stopped squeezing my toes into narrow running shoes! the @… Experience Flow 3 gives my feet a real base of support…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/products/womens-experience-flow-3-al0a85u7",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1492112475142930",
+  "page_name": "Shoes For Crews",
+  "is_active": true,
+  "start_date": 1779606000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.shoesforcrews.com/product/22489-pinnacle-runner",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "997575853304539",
+  "page_name": "Bright Money",
+  "is_active": true,
+  "start_date": 1788764400,
+  "end_date": 1795680000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "Running low on cash? @… can help ✅ \n#biggerpicturemont #reels #explore"
+   },
+   "cta_text": "Download",
+   "link_url": "http://play.google.com/store/apps/details",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1006560722160419",
+  "page_name": "Your Health Journal",
+  "is_active": true,
+  "start_date": 1781766000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Best Walking Shoes Of 2026!",
+   "body": {
+    "text": "Knee pain. Back pain. Joint pain.\n\nIt’s often the same issue:\nPoor alignment from your shoes.\n\nHF Flow helps your body move naturally again —\nso every step puts…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1021573493744671",
+  "page_name": "KURU Footwear",
+  "is_active": true,
+  "start_date": 1796803200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Time Is Running Out",
+   "body": {
+    "text": "The clock's ticking on your FSA funds! Put them toward KURU shoes and save an average of 30%. Use yours by Dec. 31.\n\n*HSA/FSA tax savings vary. Learn more at tr…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.kurufootwear.com/pages/p-hsa-fsa",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "4535505010007586",
+  "page_name": "Stoke Shoes",
+  "is_active": true,
+  "start_date": 1793865600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Foot Pain? Try Stoke's Extra Cushion",
+   "body": {
+    "text": "Foot, knee or back pain? Dr. Reeves says to start at your feet...\n\nDr. Major Reeves is a chiropractor who works every day with how people’s bodies move, feel an…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://stokeshoes.com/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1580972830269995",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1789196400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet—and the damage may not stop at your toes.\n\nMy grandmother was a root doctor in the Mississippi Delta. People c…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1120255424130442",
+  "page_name": "On",
+  "is_active": true,
+  "start_date": 1795507200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Shop Last Season",
+   "body": {
+    "text": "Selected pieces from past collections."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.on.com/shop/classics",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1654158372884159",
+  "page_name": "SILO Performance Project",
+  "is_active": true,
+  "start_date": 1795161600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Built by ultrarunners for ultrarunners",
+   "body": {
+    "text": "Built after the 2023 Grindstone 100.\nEverything has a place."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.gowithsilo.com/products/drop-kit-pro",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "2965165410529254",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Up to 50% off select styles, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1736913274740351",
+  "page_name": "Smooche",
+  "is_active": true,
+  "start_date": 1796025600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Once a Year: 60% Off + Free Gifts",
+   "body": {
+    "text": "We do this once a year, and this is it. 60% off our Reverse-Time Peptide Serum, plus free gifts in every order. It's the biggest sale we've ever run. Here's why…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://smooche.com/products/reverse-time-peptide-serum-quiz",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1470769971288791",
+  "page_name": "Reebok",
+  "is_active": true,
+  "start_date": 1797235200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Kick off your resolutions with up to 50% off training, running & sport essentials."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.reebok.com/collections/sale",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "910043572106439",
+  "page_name": "Hobibear.com",
+  "is_active": true,
+  "start_date": 1782284400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "🔥UP TO 50% OFF.",
+   "body": {
+    "text": "Hot weather + tight shoes = tired, painful feet? Not anymore.\nHOBIBEAR Wide Toe Barefoot Shoes give your feet space to breathe, move, and stay comfortable all d…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://hobibear.com/products/wolfpaw",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2412320022633066",
+  "page_name": "Your Health Journal",
+  "is_active": true,
+  "start_date": 1794384000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Stay pain-free everyday",
+   "body": {
+    "text": "My husband and I got home two weeks ago from a seven day Western Caribbean cruise out of Galveston. Four port days, three sea days, and one pair of shoes I wore…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://offers.hike-footwear.com/l/li05",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1058985967213493",
+  "page_name": "Pocket Saga - Fantasy & Action",
+  "is_active": true,
+  "start_date": 1796371200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Watch Free Episodes on Pocket Saga App valid for limited time only",
+   "body": {
+    "text": "A broke driver. A forced marriage. A mysterious ring. Then Aiden discovers he's the lost heir to the Tiger Group. His fight for revenge begins."
+   },
+   "cta_text": "Install now",
+   "link_url": "http://itunes.apple.com/app/id6478151552",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1557797175757662",
+  "page_name": "Earthing Harmony",
+  "is_active": true,
+  "start_date": 1783839600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Once they're gone... they're gone!",
+   "body": {
+    "text": "We honestly did not expect this many of you to make the switch this quickly.\n\nOver the past few weeks, we’ve watched more and more customers come to Earthing Ha…"
+   },
+   "cta_text": "See details",
+   "link_url": "https://earthingharmony.com/collections/grounding-footwear-collection",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1004133105671458",
+  "page_name": "Bearefoot",
+  "is_active": true,
+  "start_date": 1781679600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Grab a pair today!",
+   "body": {
+    "text": "Are you tired of stiff, uncomfortable shoes? 🤔 We hear you! Bearefoot shoes embrace the comfort of walking barefoot with still feeling safe. \n\n✅ Wide Toe Box: r…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://bearefoot.com/products/groovers",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "918881461088344",
+  "page_name": "SOLE",
+  "is_active": true,
+  "start_date": 1791356400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Supportive Running Insoles",
+   "body": {
+    "text": "The flimsy foam in your running shoes doesn't help you run. Try insoles designed to support YOUR feet."
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://yoursole.com/shop/footbeds/active-medium",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1681168953534120",
+  "page_name": "DICK'S Sporting Goods",
+  "is_active": true,
+  "start_date": 1796112000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Move Your Body & Mind",
+   "body": {
+    "text": "Experience extra plush cushioning that takes you further in the GEL-NIMBUS 29 running shoes."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.dickssportinggoods.com/f/asics-gel-nimbus-29-running-shoes",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "2015738216061426",
+  "page_name": "Shop PiPi Tea",
+  "is_active": true,
+  "start_date": 1796803200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Natural Relief in Weeks",
+   "body": {
+    "text": "My best friend is marrying my fiancé.\n\nShe was going to stand next to me at the altar. Now she's the one in the white dress, and she's carrying his baby.\n\nThen…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://shop.pipitea.com/hbt/gr/im/sp",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "4461696037426951",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1792738800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Free 30 day trial run",
+   "body": {
+    "text": "The Altra Fit gives your feet room to actually move. Zero drop keeps every step stable and cushioned. Try them for yourself."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/products/womens-torin-9-al0a85uh",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1517254073623348",
+  "page_name": "Whatnot",
+  "is_active": true,
+  "start_date": 1796716800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Whatnot: Shop, Sell, Connect",
+   "body": {
+    "text": "Take your sneaker game to the next level with incredible deals on the hottest styles⚡Live on Whatnot"
+   },
+   "cta_text": "Install now",
+   "link_url": "http://itunes.apple.com/app/id1488269261",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "24395723966734985",
+  "page_name": "Stepprs",
+  "is_active": true,
+  "start_date": 1753772400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your Feet Deserve Better!",
+   "body": {
+    "text": "Say Goodbye to Foot Pain & Hello to ALL-DAY Comfort 🧡\n\n✅ \"Reduces strain on the foot\" — Dr. Thomas\n✅ Support Your Overall Foot Health\n✅ 100,000+ Happy Customers…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://stepprs.com/pages/review-3",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1846558806584499",
+  "page_name": "Shoptemu",
+  "is_active": true,
+  "start_date": 1793084400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "{{product.custom_label_0}}👀 𝗗𝗶𝘀𝗰𝗼𝘃𝗲𝗿 𝗚𝗿𝗲𝗮𝘁 𝗗𝗲𝗮𝗹𝘀 🚀 🔥𝗕𝘂𝘆 𝗯𝗶𝗴, 𝘀𝗮𝘃𝗲 𝗯𝗶𝗴 🎁"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1071882239086202",
+  "page_name": "Little Joy Society",
+  "is_active": true,
+  "start_date": 1790838000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "{{product.custom_label_0}}🛍️ Grab Hot Deals 🎉\n🛒 Shop the Best\n🔥 Hot Deals Inside 🎁\nDon't Miss Out 🛍️\n🎉 Amazing Offers Await\n👀 Discover Great Deals 🚀"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "936314458936499",
+  "page_name": "Sneakers4Good",
+  "is_active": true,
+  "start_date": 1788505200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Sneakers4Good",
+   "body": {
+    "text": "Double Your Impact Today"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://sneakers4good.com/sneaker-reuse-program/",
+   "display_format": "CAROUSEL"
+  }
+ },
+ {
+  "ad_archive_id": "1062703420175412",
+  "page_name": "HIKE Footwear",
+  "is_active": true,
+  "start_date": 1794643200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Barefoot shoes for better health 🥰",
+   "body": {
+    "text": "“I’ve never stepped into a shoe this easily. No bending, no fumbling. HF Stride Hands-Off Entry is a game-changer!” – Maria, 58\n\nExperience the all-new Stride d…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li05",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "926133450569913",
+  "page_name": "Hibbett",
+  "is_active": true,
+  "start_date": 1788505200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": " ",
+   "body": {
+    "text": "POV: One pair became your entire personality. Find your next obsession at Hibbett."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.hibbett.com/sneakers/shop-all/womens/",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1439937214791254",
+  "page_name": "Shoptemu",
+  "is_active": true,
+  "start_date": 1797321600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1866974424430086",
+  "page_name": "Footstr",
+  "is_active": true,
+  "start_date": 1793430000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Don’t make the same mistake I did…",
+   "body": {
+    "text": "I ordered the Footstr InsoleX to fix my kid’s flat feet...\n\nAnd then I panicked.\n\nWas my kid going to even like these?\n\nWhat if he wore them once and pulled the…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://getfootstr.com/products/footstr-insolex",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "988736427244369",
+  "page_name": "Sneaker Cleaning Tips",
+  "is_active": true,
+  "start_date": 1795593600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Stop washing your walking shoes in the washing machine",
+   "body": {
+    "text": "Stop throwing your walking shoes in the washing machine. You're damaging them. A shoe store owner told me that when I was about to spend $190 on new ones. What…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://try.kaliteas.com/li1",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1165978508619230",
+  "page_name": "Veloci Running",
+  "is_active": true,
+  "start_date": 1766131200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Veloci Ascent",
+   "body": {
+    "text": "\"I’m in LoveI am extremely satisfied with these shoes. so comfortable and felt great on my long run , I’m definitely recommending them to my friends and soon I…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://velocirunning.com/products/mens-ascent-black",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "28663333440032816",
+  "page_name": "Golden Years Solutions",
+  "is_active": true,
+  "start_date": 1794384000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Too Slow to Catch His Crush! ❤️",
+   "body": {
+    "text": "😂 I spent THREE WEEKS trying to ask this beautiful woman out.\n\nThree weeks!\n\nEvery morning, I'd see her walking her dog.\n\nBeautiful smile.\n\nSilver hair.\n\nWalkin…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li05",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1622068809236529",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1794988800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Shop adidas Hyperboost Edge at Fleet Feet",
+   "body": {
+    "text": "Maximum cushioning and energized comfort for versatile, everyday training."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/products/mens-adidas-hyperboost-edge",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1446030967665411",
+  "page_name": "DoorDash",
+  "is_active": true,
+  "start_date": 1794470400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "From workout staples to everyday favorites, shop Nike women’s styles on DoorDash, delivered in as little as 30 minutes. See app for ETA."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.doordash.com/brands/nike",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2151847775593485",
+  "page_name": "Many Hopes",
+  "is_active": true,
+  "start_date": 1779865200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Give 100% directly to survivors",
+   "body": {
+    "text": "Who is going to solve the BIG issues like child slavery and poverty? Thomas discovered an unlikely answer… \n\nAt Many Hopes, we believe that children who have su…"
+   },
+   "cta_text": "See details",
+   "link_url": "https://manyhopes.org/rise/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1597461435489898",
+  "page_name": "Altra Running",
+  "is_active": true,
+  "start_date": 1793170800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "The foot is our first point of contact with the ground during running, yet it’s often one of the most overlooked areas in strength training.\n\nWe prioritize the…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.altrarunning.com/en-us/products/womens-vanish-pulse-al0a85up",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2377502239310395",
+  "page_name": "Stepprs",
+  "is_active": true,
+  "start_date": 1753772400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your Feet Deserve Better!",
+   "body": {
+    "text": "Say Goodbye to Foot Pain & Hello to ALL-DAY Comfort 🧡\n\n✅ \"Reduces strain on the foot\" — Dr. Thomas\n✅ Support Your Overall Foot Health\n✅ 25,000+ Happy Customers…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://stepprs.com/products/insole",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1253034363010792",
+  "page_name": "Relay Goods",
+  "is_active": true,
+  "start_date": 1773817200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER"
+  ],
+  "collation_count": 6,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Unworn Elite Gear for Less",
+   "body": {
+    "text": "Budget-friendly performance footwear from top brands. Shop certified running shoes that others returned — but you'll love."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://relaygoods.com/",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1122821187001785",
+  "page_name": "JenniBag",
+  "is_active": true,
+  "start_date": 1793865600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Which Travel Bag Packs Smarter?",
+   "body": {
+    "text": "I used to think a bigger travel bag automatically meant easier packing... but apparently NOT. 😂\n\nBecause what's the point of having all that extra space if I'm…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://go.jennibag.com/E-HYPO35",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1018353317936117",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1792047600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here is the main reason your feet are hurting 👇"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1455626343041582",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Start With fit id®",
+   "body": {
+    "text": "Fleet Feet fit id found me my perfect fit with Cloudmonster 3."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/on",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1578265130162721",
+  "page_name": "Eastern New Mexico University - Roswell",
+  "is_active": true,
+  "start_date": 1791529200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "🏃‍♂️ Get ready to lace up your running shoes for the ENMU Roswell Spring Blast 2027! 👟\n\nWhether you are aiming for a personal best or just looking for a fun mor…"
+   },
+   "cta_text": null,
+   "link_url": null,
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1433238708799422",
+  "page_name": "Smooche",
+  "is_active": true,
+  "start_date": 1796803200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Once a Year: 60% Off + Free Gifts",
+   "body": {
+    "text": "We do this once a year, and this is it. 60% off our Reverse-Time Peptide Serum, plus free gifts in every order. It's the biggest sale we've ever run. Here's why…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://smooche.com/products/reverse-time-peptide-serum-quiz",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1836945337611736",
+  "page_name": "Team VKTRY",
+  "is_active": true,
+  "start_date": 1796976000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "120 Day Money Back Guarantee",
+   "body": {
+    "text": "1M+ pairs sold. Here's why athletes swap out the foam. Love it or your money back for 120 days."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://vktry.com/pages/parents",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1455643153411495",
+  "page_name": "United Chronicles",
+  "is_active": true,
+  "start_date": 1795075200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "United Chronicles",
+   "body": {
+    "text": "“If you can’t do things my son’s way, pack your things and leave,” my mother-in-law told me after my husband brought up divorce again. I was 49, and for 24 year…"
+   },
+   "cta_text": "Like Page",
+   "link_url": "https://facebook.com/61551373670425",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "952045767886342",
+  "page_name": "Homegroth gift",
+  "is_active": true,
+  "start_date": 1782025200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "🌿 Breathable woven upper lets your toes breathe freely—no sweaty, stuffy feet even after walking all day. Wear them in the summer, and it’ll feel like your feet…"
+   },
+   "cta_text": "Like Page",
+   "link_url": null,
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1012976261483351",
+  "page_name": "Your Health Journal",
+  "is_active": true,
+  "start_date": 1781852400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Best Walking Shoe 2026!",
+   "body": {
+    "text": "After years of knee pain, I thought my running days Experience the sensation of walking on clouds with HF Cloud…\n \n💭 Designed based on feedback from 1,450,000+…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "928854670251662",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1785913200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet. I have operated on thousands of bunions. I have cut this damage out of feet for over a decade. And every sing…"
+   },
+   "cta_text": "See details",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "5267210680266753",
+  "page_name": "Smooche",
+  "is_active": true,
+  "start_date": 1797062400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Once a Year: 60% Off + Free Gifts",
+   "body": {
+    "text": "We do this once a year, and this is it. 60% off our Reverse-Time Peptide Serum, plus free gifts in every order. It's the biggest sale we've ever run. Here's why…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://smooche.com/products/reverse-time-peptide-serum-quiz",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1144362041517586",
+  "page_name": "Detox Support Community",
+  "is_active": true,
+  "start_date": 1794988800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Feel Like Yourself Again",
+   "body": {
+    "text": "I found my brother's kidney results in a coffee can full of receipts, sitting right next to a fishing license he never got to use.\n\nThe license still had the fo…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://auniva.co/products/pomegranate",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2700151603736895",
+  "page_name": "Pocket Saga - Fantasy & Action",
+  "is_active": true,
+  "start_date": 1790751600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Watch Free Episodes on Pocket Saga App valid for limited time only",
+   "body": {
+    "text": "A broke driver. A forced marriage. A mysterious ring. Then Aiden discovers he's the lost heir to the Tiger Group. His fight for revenge begins."
+   },
+   "cta_text": "Install now",
+   "link_url": "http://itunes.apple.com/app/id6478151552",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1155770190672141",
+  "page_name": "Temu",
+  "is_active": true,
+  "start_date": 1797321600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "950840027992416",
+  "page_name": "Holabird Sports",
+  "is_active": true,
+  "start_date": 1781766000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Running starts here. ✨ Holabird Sports isn’t just another store—we’re a family-owned team that’s been helping athletes push further since 1981. Based in Baltimo…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.holabirdsports.com/collections/hoka-running-shoes",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1472625571413094",
+  "page_name": "HIKE Footwear",
+  "is_active": true,
+  "start_date": 1793257200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1162597796725749",
+  "page_name": "Nerve Support Community",
+  "is_active": true,
+  "start_date": 1794988800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Feel Like Yourself Again",
+   "body": {
+    "text": "My son Dale repaved my driveway for Mother's Day this year, and I stood barefoot on the wet concrete to leave a handprint like I did when he was 4, and that's w…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://auniva.co/products/amla-192011/",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1689203622161900",
+  "page_name": "Fix My Running",
+  "is_active": true,
+  "start_date": 1785222000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Most Physios Miss This In Runners",
+   "body": {
+    "text": "Running wasn’t the problem… \n\nMy muscles were.\n\nThere’s a rumour that running damages your knees.\n\nAnd it does…\n\nIf they're weak.\n\nWhen my knee pain started, I…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://fixmyrunning.com/root-cause-analysis/quiz-page",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "935219425566721",
+  "page_name": "Relay Goods",
+  "is_active": true,
+  "start_date": 1773903600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER"
+  ],
+  "collation_count": 6,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Premium Running Deals Found",
+   "body": {
+    "text": "Stop overpaying for miles. Get unworn, top-tier running shoes at extreme value. High performance meets huge savings."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://relaygoods.com/",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1446010704181190",
+  "page_name": "Hollow Alpaca Socks",
+  "is_active": true,
+  "start_date": 1795852800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "14+ Hours. No Swelling. No Painful Red Marks.",
+   "body": {
+    "text": "Compression socks aren’t supposed to hurt.\n\nBut most options are way too tight, overheat your feet, and start sliding down halfway through your day.\n\nHollow Soc…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://hollowsocks.com/pages/10r-compression-g1",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1905412917540337",
+  "page_name": "Brooks Running",
+  "is_active": true,
+  "start_date": 1796371200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 4,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "three marathons later… one thing hasn’t changed: my love for the @… Glycerin Max!!\n\nso excited to enter my next chapter of running with the Glycerin…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://www.brooksrunning.com/en_us/featured/glycerin/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1495004269022556",
+  "page_name": "Gravity Defyer",
+  "is_active": true,
+  "start_date": 1787382000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Engineered To Absorb Impact, Not Just Cushion It",
+   "body": {
+    "text": "Before you buy another pair of sneakers, read this.\n\nThat heavy, achy feeling by mid-afternoon. The stiffness when you finally stand up after sitting too long.…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.gravitydefyer.com/pages/orthopedic-shoes",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1631336465221537",
+  "page_name": "Fleet Feet",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Discover Altra at Fleet Feet",
+   "body": {
+    "text": "Treat yourself to the fit id® Outfitting Experience and feel the difference."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.fleetfeet.com/p/altra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1082935927988886",
+  "page_name": "Everyday Picks",
+  "is_active": true,
+  "start_date": 1790838000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.short_description}}",
+   "body": {
+    "text": "{{product.custom_label_0}}👀 Discover Great Deals 🚀\n🔥Buy big, save big 🎁"
+   },
+   "cta_text": "Download",
+   "link_url": "https://www.temu.com/kuiper/un3.html",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1398993048830469",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788418800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet.\n\nI am a charge nurse. I spend twelve hours a day on my feet, and I watch nurses limp to their cars after ever…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2247995405995563",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1784703600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Look. This is a healthy foot. This is the equipment you were issued the day you were born. Wide. Toes spread. Big toe straight. And this is what thirty years of…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2698541120562189",
+  "page_name": "Runner's World",
+  "is_active": true,
+  "start_date": 1790838000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "These deals include daily trainers, stability shoes, and marathon racers."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.amazon.com/shop/runnersworld/list/K35D8T3F24RS",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1101623892666518",
+  "page_name": "Foot Alignment Journal",
+  "is_active": true,
+  "start_date": 1793430000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Support Flat Feet the Right Way",
+   "body": {
+    "text": "Millions of parents are treating their child’s foot and leg pain the wrong way, without even realizing it.\n\nA leading pediatric specialist just exposed the hidd…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "http://getfootstr.com/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2412241559594464",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "lululemon",
+   "body": {
+    "text": "500+ styles are in play. Close out the year strong, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1572417131602942",
+  "page_name": "Energy Healing Tips",
+  "is_active": true,
+  "start_date": 1796716800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 24,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "The Meanest Rich Man In The County Stared At My Necklace. One Week Later, He Tripled My Pay.",
+   "body": {
+    "text": "Two jobs since I was sixteen. Never a hundred dollars ahead.\n\nThree weeks ago, my sister sent me a little silver knot for my birthday. \"A lucky charm,\" she wrot…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://avera-paris.com/products/avera-witch-knot-birthstone-necklace",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1793076655308769",
+  "page_name": "DoorDash",
+  "is_active": true,
+  "start_date": 1794470400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "From workout staples to everyday favorites, shop Nike women’s styles on DoorDash, delivered in as little as 30 minutes. See app for ETA."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.doordash.com/brands/nike",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1444063790940964",
+  "page_name": "Peak Footwear",
+  "is_active": true,
+  "start_date": 1789455600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Labor Day Sale",
+   "body": {
+    "text": "Goodbye foot pain! Hello all-day comfort.. 👣☁️\n\nPeak Footwear their shoes feel like walking on clouds. Your feet will express their gratitude! 😌\n\nJoin 100.000+…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://peak-footwear.com/collections/peak-winter-barefoot-shoes",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1944167322917329",
+  "page_name": "Rowlett Bowl-a-Rama",
+  "is_active": true,
+  "start_date": 1785308400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "3 Packages. Pick One. Celebrate.",
+   "body": {
+    "text": "You bring the cake. We'll do the rest. Lanes reserved, shoes ready, pizza coming out hot, soda refilled all afternoon, and a host running the show so you can ac…"
+   },
+   "cta_text": "Book now",
+   "link_url": "https://rowlettbowlarama.com/Birthdays",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2099101570692203",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788764400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 2 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet.\n\nI am Dr. Harmon. I have spent forty years in operating rooms—long enough to see the same preventable damage…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1475796553683020",
+  "page_name": "Many Hopes",
+  "is_active": true,
+  "start_date": 1779865200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "See details",
+   "link_url": "https://manyhopes.org/rise/",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "29164668513133535",
+  "page_name": "Hobibear.com",
+  "is_active": true,
+  "start_date": 1787209200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your Toes Need More Room 👣",
+   "body": {
+    "text": "👟 Still wearing shoes that leave your feet feeling restricted?\n\nIt’s time to give your toes some space.\n\nHOBIBEAR Wide Toe Barefoot Shoes are made for moving, w…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://hobibear.com/products/umbra",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1157934956819544",
+  "page_name": "SHEIN",
+  "is_active": true,
+  "start_date": 1796716800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Today's hot deals\nExplore chic picks now\nGet more surprises from SHEIN"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://m.shein.com/us/ark/default",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "2265372497533166",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1785049200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE + $10 Gift Card",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet. I see my students wearing these every single day. Let me rate them.\n\nNumber one. Skechers Memory Foam. I know…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "847555651777565",
+  "page_name": "Sneakers4Good",
+  "is_active": true,
+  "start_date": 1788505200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Sneakers4Good",
+   "body": {
+    "text": "Double Your Impact Today"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://sneakers4good.com/sneaker-reuse-program/",
+   "display_format": "CAROUSEL"
+  }
+ },
+ {
+  "ad_archive_id": "1702834075177400",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788418800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet.\n\nI am a charge nurse. I spend twelve hours a day on my feet, and I watch nurses limp to their cars after ever…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1753530366776979",
+  "page_name": "Flux Footwear",
+  "is_active": true,
+  "start_date": 1793952000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 9,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "HSA/FSA Approved with TrueMed",
+   "body": {
+    "text": "PSA for anyone with an HSA or FSA card: you can use it on Flux. Your comfort just became a qualified expense."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://fluxfootwear.com/pages/truemed",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1069715386150033",
+  "page_name": "Whatnot",
+  "is_active": true,
+  "start_date": 1796716800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Whatnot: Shop, Sell, Connect",
+   "body": {
+    "text": "Take your sneaker game to the next level with incredible deals on the hottest styles⚡Live on Whatnot"
+   },
+   "cta_text": "Install now",
+   "link_url": "http://play.google.com/store/apps/details",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2643053906133377",
+  "page_name": "Balabala International",
+  "is_active": true,
+  "start_date": 1792306800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "🤍 Balabala Kids Unisex Retro Colorblock Running Shoes",
+   "body": {
+    "text": "👟 Retro Style, Made for Little Movers!\n🌬️ Flexible Comfort with Every Step.\n🔥 Fresh Kicks Starting at Just $13.99!"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://balabala.com/collections/shoes",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2429996764202704",
+  "page_name": "KURU Footwear",
+  "is_active": true,
+  "start_date": 1795766400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Time Is Running Out",
+   "body": {
+    "text": "The clock's ticking on your FSA funds! Put them toward KURU shoes and save an average of 30%. Use yours by Dec. 31.\n\n*HSA/FSA tax savings vary. Learn more at tr…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.kurufootwear.com/pages/p-hsa-fsa",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "2948656222181713",
+  "page_name": "lululemon",
+  "is_active": true,
+  "start_date": 1798099200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Up to 50% off select styles, in-store and online."
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://shop.lululemon.com/c/we-made-too-much/n18mhd",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1756888635649851",
+  "page_name": "Stepprs",
+  "is_active": true,
+  "start_date": 1792652400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Your Feet Deserve Better!",
+   "body": {
+    "text": "Say Goodbye to Foot Pain & Hello to ALL-DAY Comfort 🧡\n\n✅ \"Reduces strain on the foot\" — Dr. Thomas\n✅ Support Your Overall Foot Health\n✅ 25,000+ Happy Customers…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://stepprs.com/products/insole",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "985418547787251",
+  "page_name": "TANOA ",
+  "is_active": true,
+  "start_date": 1781074800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Basketball Jerseys & Shorts $25",
+   "body": {
+    "text": "🏀 PROMO ALERT 🏀\n\nBasketball Jerseys & Shorts are now just $25 each (Regularly $44.95).\n\n🔥 Save almost 45%\n🔥 Multiple colors available\n🔥 Built for performance an…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://tanoa.shop/collections/jerseys-shorts",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1171477125850957",
+  "page_name": "Lems Shoes",
+  "is_active": true,
+  "start_date": 1796803200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "A More Natural Way to Run",
+   "body": {
+    "text": "Meet ZENSPEED, the first-ever running line from Lems. Lightweight construction, low-drop platforms, and a natural, foot-shaped fit bring running back to the bas…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://www.lemsshoes.com/collections/lems-zenspeed-running-shoes",
+   "display_format": "IMAGE"
+  }
+ },
+ {
+  "ad_archive_id": "1652996936371017",
+  "page_name": "AESKA",
+  "is_active": true,
+  "start_date": 1795420800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Up to 50% off, before we sell out again",
+   "body": {
+    "text": "🖤 BLACK FRIDAY: up to 50% off the AESKA Magnetic Shoehorn. While stock lasts.\n\nA quick heads-up from our team in Scandinavia.\n\nLast year our wooden shoehorn sol…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://aeska.co/products/magnetic-shoehorn",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1162517233100373",
+  "page_name": "Pocket FM Stories",
+  "is_active": true,
+  "start_date": 1791529200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "To find out, listen to the audio series 'The Godfather's Son' (FREE for a limited period of time) Click on the link belo…",
+   "body": {
+    "text": "Aiden fought with dogs for bread. Got jumped by boys in the orphanage. But he never backed down. Every fight made him harder and stronger. Years later, that sam…"
+   },
+   "cta_text": "Install now",
+   "link_url": "http://itunes.apple.com/app/id1538433480",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1517841973828345",
+  "page_name": "Are You Okay?",
+  "is_active": true,
+  "start_date": 1797926400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": null,
+   "body": {
+    "text": "is it really an everything shower if you're not using @……? 👀 💦 #naturiumpartner\n\n(with @… + @…)\n\n👉 follow @… for more episo…"
+   },
+   "cta_text": null,
+   "link_url": null,
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2634252117310700",
+  "page_name": "Kintoe Socks",
+  "is_active": true,
+  "start_date": 1797148800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 3, Get 4 Free",
+   "body": {
+    "text": "Over 40,000 strides in a marathon, standard tube socks force your toes to rub skin on skin.\n\nMeet Kintoe Coolmax Performance Ankle toe socks.\n✅ Blister Protecti…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://kintoe.com/pages/running-lander-v1-1",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "974552445495271",
+  "page_name": "ANTA",
+  "is_active": true,
+  "start_date": 1780902000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": null,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "Run With Our Best, explore the ANTA running shoes.👟🔥 Designed for marathoners, pros, and runners who demand more!"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://anta.com/collections/anta-running",
+   "display_format": "DPA"
+  }
+ },
+ {
+  "ad_archive_id": "1158745316967243",
+  "page_name": "Hushed Eucalyptus Socks",
+  "is_active": true,
+  "start_date": 1797753600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Compression Socks You Can Actually Get On",
+   "body": {
+    "text": "\"Ditch your old compression socks! These are insanely soft and breathable. PLUS they're a breeze to get on and don't cause that dreaded compression sock itch...…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://hushedsocks.com/pages/product-aware-listicle-v2",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "4095584024014518",
+  "page_name": "Konjoun Barefoot",
+  "is_active": true,
+  "start_date": 1774594800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "🦶 Reverse Foot Atrophy Using Ancient Biomechanics",
+   "body": {
+    "text": "🌲 Inspired by 200,000 years of walking on forest floors, our latest drop brings nature's training ground to your feet. Barefoot socks engineered with real wood-…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://konjoun.com/products/supersocks-wood-carved-edition",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "3835358500103186",
+  "page_name": "Nurse Finds",
+  "is_active": true,
+  "start_date": 1771228800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Podiatrist Recommended",
+   "body": {
+    "text": "\"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.\n\nI switched to ComfortWear 2 years ago,…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://comfortorthowear.com/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "858723863578554",
+  "page_name": "TC Running Company",
+  "is_active": true,
+  "start_date": 1765353600,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Support Local Running",
+   "body": {
+    "text": "🏃‍♂️🏃‍♀️ Your premium running and gear destination with a hometown touch! Locally owned and operated, TC Running Company has five locations around the Twin Citi…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://tcrunningco.com/",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1582770383510651",
+  "page_name": "Nurse Finds",
+  "is_active": true,
+  "start_date": 1784185200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "MESSENGER"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Expert-Recommended",
+   "body": {
+    "text": "\"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.\n\nI switched to ComfortWear 2 years ago,…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://comfortorthowear.com/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2877146185972006",
+  "page_name": "Senior Health Insider",
+  "is_active": true,
+  "start_date": 1788073200,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 2,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1, Get 1 FREE",
+   "body": {
+    "text": "Here are four shoes that are destroying your feet.\n\nI am a charge nurse. I spend twelve hours a day on my feet, and I watch nurses limp to their cars after ever…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://trybronoir.com/pages/10-reasons-people-over-50-walk-painfree",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1616870396029119",
+  "page_name": "Konjoun Barefoot",
+  "is_active": true,
+  "start_date": 1774594800,
+  "end_date": 1798185600,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "🔒 Limited Drop: 1,000 Pairs Only. Sold Out = 12-Week Restock.",
+   "body": {
+    "text": "🌲 Inspired by 200,000 years of walking on forest floors, our latest drop brings nature's training ground to your feet. Barefoot socks engineered with real wood-…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://konjoun.com/products/supersocks-wood-carved-edition",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2075695133028025",
+  "page_name": "HIKE Footwear",
+  "is_active": true,
+  "start_date": 1782198000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "MESSENGER",
+   "THREADS"
+  ],
+  "collation_count": 5,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "{{product.name}}",
+   "body": {
+    "text": "{{product.brand}}"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "1494147312653084",
+  "page_name": "Your Health Journal",
+  "is_active": true,
+  "start_date": 1795852800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Healthier Feet Start Here 👟",
+   "body": {
+    "text": "Your feet weren't designed for stiff, narrow shoes. 🦶\n\nBarefoot shoes help your feet move the way nature intended:\n\n✅ Wide toe box gives your toes room to sprea…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li05",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1145068688605071",
+  "page_name": "CEP",
+  "is_active": true,
+  "start_date": 1796198400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Run Light. Push Off Faster.",
+   "body": {
+    "text": "The shoe that makes you want to pick up the pace.\n\nMeet the CEP Optaspeed: a light, responsive ride with BowTech dual-plate energy return, made for easy runs, f…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://ceprunning.com/pages/pro-run-optaspeed-bowtech",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "1201290562336649",
+  "page_name": "Golden Years Solutions",
+  "is_active": true,
+  "start_date": 1797840000,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 3,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "She Hasn't Fallen Since 💜",
+   "body": {
+    "text": "😳 I'M 73. I FELL FIVE TIMES IN FOURTEEN MONTHS.\n\nAnd not one doctor ever looked down at my feet.\n\nMy name is Barbara.\n\nI've lived in the same house outside Tole…"
+   },
+   "cta_text": "Shop now",
+   "link_url": "https://offers.hike-footwear.com/l/li06",
+   "display_format": "VIDEO"
+  }
+ },
+ {
+  "ad_archive_id": "2082780112379211",
+  "page_name": "Pocket FM Stories",
+  "is_active": true,
+  "start_date": 1794988800,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "To find out, listen to the audioseries 'His Cursed Queen' (FREE for a limited period of time) Click on the link below to…",
+   "body": {
+    "text": "She lived in hell … now she’s ready to watch them suffer. #maskedbride #PocketFM #AlphaFury #DramaAlert #drama #PocketFM #PowerShift #AlphaFemale #fantasy #dram…"
+   },
+   "cta_text": "Install now",
+   "link_url": "http://itunes.apple.com/app/id1538433480",
+   "display_format": "DCO"
+  }
+ },
+ {
+  "ad_archive_id": "3007391092953665",
+  "page_name": "Koriderm",
+  "is_active": true,
+  "start_date": 1797926400,
+  "end_date": 1798272000,
+  "publisher_platform": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "AUDIENCE_NETWORK",
+   "WHATSAPP",
+   "THREADS"
+  ],
+  "collation_count": 1,
+  "input": "running shoes",
+  "snapshot": {
+   "title": "Buy 1 Get 2 Free Today Only!",
+   "body": {
+    "text": "Women over 50 are quietly switching from injections to a Korean cream.\n\n10 reasons why, from the woman who tried it:\n→ Tired eyes, even after 8 hours of sleep\n→…"
+   },
+   "cta_text": "Learn more",
+   "link_url": "https://koriderm.com/pages/adv1-prime-day",
+   "display_format": "VIDEO"
+  }
+ }
+]
